@@ -64,7 +64,8 @@ This table describes the current build and is not a guarantee that every EliteBo
 **Download links:**
 
 - Download The latest MacOS.Tahoe.zip from [Releases](https://github.com/abdullihh/macos-on-hp-elitebook/releases/)
-- Download [Rufus](https://rufus.ie/en/#download)
+- Download Rufus [Rufus Website](https://rufus.ie/en/#download/)
+- Download OC Auxiliary Tools from [Releases](https://github.com/ic005k/OCAuxiliaryTools/releases/)
 
 ### 2. Create the installer
 
@@ -119,11 +120,13 @@ USB Drive/
  
 ### 7. Installing EFI (last step)
 
-- Download [OC Auxiliary Tools](https://github.com/ic005k/OCAuxiliaryTools/releases)
-- Open it in macOS and click on Edit -> Mount ESP then it should mount the EFI partition as NO NAME or EFI.
+- Open **OC Auxiliary Tools** in macOS and click on Edit -> Mount ESP then it should mount the EFI partition as NO NAME or EFI.
 - Back up everything in that partition to an external USB drive before changing anything as it contains important Firmware files.
 - Now copy the macOS EFI folder into your EFI partition and merge the folders.
-- Now when you restart it should boot you straight to OpenCore Boot Manager instead of Windows.
+- After copying files, Restart and Press **F9** immediately when HP logo shows up.
+- Now Select **Boot From File** and look for your EFI Partition. (The Top/First Partition Should be your EFI System Partition)
+- Then navigate to the **/EFI/OC/OpenCore.efi** file and click enter.
+- Now Everytime you restart it should boot you straight to OpenCore Boot Menu instead of Windows.
 
 **Troubleshooting**
 
